@@ -8,7 +8,7 @@ import net.momirealms.craftengine.core.item.Item;
 import net.momirealms.craftengine.core.item.ItemBuildContext;
 import net.momirealms.craftengine.core.item.ItemDefinition;
 import net.momirealms.craftengine.core.item.processor.ItemProcessorFactory;
-import net.momirealms.craftengine.core.item.processor.SimpleNetworkItemProcessor;
+import net.momirealms.craftengine.core.item.processor.NetworkItemProcessor;
 import net.momirealms.craftengine.core.plugin.config.ConfigSection;
 import net.momirealms.craftengine.core.plugin.config.ConfigValue;
 import net.momirealms.craftengine.core.plugin.context.ContextKey;
@@ -20,7 +20,7 @@ import java.util.Date;
 import java.util.List;
 import java.util.Map;
 
-public final class GetArgumentsProcessor implements SimpleNetworkItemProcessor {
+public final class GetArgumentsProcessor implements NetworkItemProcessor {
     public static final ItemProcessorFactory<GetArgumentsProcessor> FACTORY = new Factory();
     private final boolean attribute;
 

@@ -5,7 +5,7 @@ import it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap;
 import net.momirealms.craftengine.core.item.Item;
 import net.momirealms.craftengine.core.item.ItemBuildContext;
 import net.momirealms.craftengine.core.item.processor.ItemProcessorFactory;
-import net.momirealms.craftengine.core.item.processor.SimpleNetworkItemProcessor;
+import net.momirealms.craftengine.core.item.processor.NetworkItemProcessor;
 import net.momirealms.craftengine.core.plugin.config.ConfigSection;
 import net.momirealms.craftengine.core.plugin.config.ConfigValue;
 import net.momirealms.craftengine.core.plugin.context.number.NumberProvider;
@@ -13,7 +13,7 @@ import net.momirealms.craftengine.libraries.nbt.CompoundTag;
 
 import java.util.Map;
 
-public final class RandomNumberProcessor implements SimpleNetworkItemProcessor {
+public final class RandomNumberProcessor implements NetworkItemProcessor {
     public static final ItemProcessorFactory<RandomNumberProcessor> FACTORY = new Factory();
     private final Map<String, NumberProvider> numberProviders;
 

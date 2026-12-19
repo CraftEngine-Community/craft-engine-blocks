@@ -7,7 +7,7 @@ import net.momirealms.craftengine.core.item.ItemBuildContext;
 import net.momirealms.craftengine.core.item.component.DataComponentKeys;
 import net.momirealms.craftengine.core.item.component.value.Enchantment;
 import net.momirealms.craftengine.core.item.processor.ItemProcessorFactory;
-import net.momirealms.craftengine.core.item.processor.SimpleNetworkItemProcessor;
+import net.momirealms.craftengine.core.item.processor.NetworkItemProcessor;
 import net.momirealms.craftengine.core.plugin.config.ConfigSection;
 import net.momirealms.craftengine.core.plugin.config.ConfigValue;
 import net.momirealms.craftengine.core.util.AdventureHelper;
@@ -20,7 +20,7 @@ import net.momirealms.craftengine.libraries.adventure.text.format.TextDecoration
 import java.util.List;
 import java.util.Map;
 
-public record EnchantmentsLoreProcessor(Map<Key, String> descriptions) implements SimpleNetworkItemProcessor {
+public record EnchantmentsLoreProcessor(Map<Key, String> descriptions) implements NetworkItemProcessor {
     public static final ItemProcessorFactory<EnchantmentsLoreProcessor> FACTORY = new Factory();
     private static final Style DEFAULT_STYLE = Style.style().color(NamedTextColor.GRAY).decoration(TextDecoration.ITALIC, false).build();
     private static final Component SPLIT_COMPONENT = Component.text(" ");
